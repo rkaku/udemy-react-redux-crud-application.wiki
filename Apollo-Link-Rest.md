@@ -4,6 +4,10 @@
 
 # npm install --save apollo-link-rest apollo-link graphql graphql-anywhere qs
 
+# npm install --save graphql-tag
+
+# npm install --save react-apollo
+
 ```
 import { ApolloClient } from 'apollo-client'
 import { InMemoryCache } from 'apollo-cache-inmemory'
@@ -18,8 +22,6 @@ const client = new ApolloClient({
   cache: new InMemoryCache()
 })
 ```
-
-# npm install --save graphql-tag
 
 ```
 const query = gql`
