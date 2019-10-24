@@ -1,12 +1,22 @@
-# npm install --save apollo-client
+# yarn add apollo-link-rest graphql-anywhere qs
 
-# npm install --save apollo-cache-inmemory
+# yarn add react-apollo graphql
 
-# npm install --save apollo-link-rest apollo-link graphql graphql-anywhere qs
+# apollo-boost
 
-# npm install --save graphql-tag
+apollo-client
 
-# npm install --save react-apollo
+apollo-cache
+
+apollo-cache-inmemory
+
+apollo-link
+
+apollo-link-http
+
+apollo-link-error
+
+graphql-tag
 
 ```
 import { ApolloClient } from 'apollo-client'
