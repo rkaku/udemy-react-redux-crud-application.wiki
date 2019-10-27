@@ -1,5 +1,3 @@
-# Generics
-
 ```ts
 interface Box<T = string extends string | number> {
   value: T
