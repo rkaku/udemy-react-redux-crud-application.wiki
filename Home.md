@@ -1,3 +1,8 @@
+### T -> Type
+### K -> Key
+### U -> Unknown
+### E -> Element
+
 [Simple][1]
 
 [1]: https://github.com/apollographql/apollo-link-rest/tree/master/examples/simple "https://github.com/apollographql/apollo-link-rest/tree/master/examples/simple"
