@@ -1,5 +1,3 @@
-# Component
-
 ```ts
 export type Row = {
   id: string
@@ -50,5 +48,3 @@ const Component: React.FC<Props> = props => (
   </tbody>
 )
 ```
-
-# Hooks
