@@ -1,3 +1,7 @@
+[Anzai][0]
+
+[0]: http://slamdunk.get0ver.net/anzai/305 "http://slamdunk.get0ver.net/anzai/305"
+
 ### T -> Type
 ### K -> Key
 ### U -> Unknown
